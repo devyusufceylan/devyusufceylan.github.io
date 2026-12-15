@@ -8,19 +8,31 @@
 <link rel="icon" href="hyper-pi-logo-64.png" type="image/png" sizes="64x64">
 <meta name="description" content="Hyper-Pi — terminal coding agent for Windows. Run: hp">
 <style>
-  html, body { margin: 0; height: 100%; background: #0b0d12; color: #f2f4f8; font-family: system-ui, sans-serif; }
-  main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; padding: 24px; }
+  html, body { margin: 0; background: #0b0d12; color: #f2f4f8; font-family: system-ui, sans-serif; }
+  main { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; padding: 40px 24px; box-sizing: border-box; }
   img.logo { width: 128px; height: 128px; }
-  h1 { margin: 0; font-size: 34px; letter-spacing: 0.08em; }
-  p { margin: 0; color: #9aa3b2; }
+  h1 { margin: 0; font-size: 36px; letter-spacing: 0.08em; }
+  p.lead { margin: 0; color: #c7cdd9; max-width: 560px; line-height: 1.5; }
   code { background: #171b24; border: 1px solid #262c3a; border-radius: 6px; padding: 2px 8px; color: #ffb37a; }
+  ul.features { margin: 8px 0 0; padding: 0; list-style: none; color: #9aa3b2; line-height: 1.9; text-align: left; }
+  ul.features b { color: #f2f4f8; font-weight: 600; }
+  .install { margin-top: 10px; background: #10131c; border: 1px solid #262c3a; border-radius: 10px; padding: 14px 22px; font-family: ui-monospace, monospace; }
+  .install .dim { color: #5f6878; }
 </style>
 </head>
 <body>
 <main>
   <img class="logo" src="hyper-pi-logo-64.png" width="128" height="128" alt="Hyper-Pi flame H logo">
   <h1>HYPER-PI</h1>
-  <p>Terminal coding agent for Windows. Launch it with <code>hp</code>.</p>
+  <p class="lead">A terminal coding agent for Windows. Pick a model, run <code>hp</code>, and work in your codebase with file tools, shell execution, browser and research tools, subagents, and sessions that survive restarts.</p>
+  <ul class="features">
+    <li><b>Models &amp; providers</b> — switch anytime with <code>/models</code></li>
+    <li><b>AUTO thinking</b> — a decision model picks the reasoning level per prompt and after tool batches</li>
+    <li><b>Themes</b> — bundled themes including 2077, switchable with <code>/theme</code></li>
+    <li><b>Sessions</b> — browse and resume across projects with <code>/sessions</code></li>
+    <li><b>Verified updates</b> — <code>hp update</code> installs SHA-256-checked releases</li>
+  </ul>
+  <div class="install"><span class="dim">$</span> hp</div>
 </main>
 </body>
 </html>
